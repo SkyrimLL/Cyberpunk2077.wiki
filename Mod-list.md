@@ -44,11 +44,11 @@ Mods List
 
 ## Survival / Physics)
 
-* [Live in Night City (a.k.a. survival mode)](https://www.nexusmods.com/cyberpunk2077/mods/3729] : (*) Need to sleep in main apartment to get a Resting bonus. Other apartments are not recognized.
+* [Live in Night City (a.k.a. survival mode)](https://www.nexusmods.com/cyberpunk2077/mods/3729) : (*) Need to sleep in main apartment to get a Resting bonus. Other apartments are not recognized.
 * [Sensible Stamina and Athletics](https://www.nexusmods.com/cyberpunk2077/mods/2861)
 * [Limited Encumbrance](https://www.nexusmods.com/cyberpunk2077/mods/3964 )
 * [Weights for items](https://www.nexusmods.com/cyberpunk2077/mods/3985)
-* [LDE - Lightweight Difficulty Enhancer](https://www.nexusmods.com/cyberpunk2077/mods/5209] : (*) Fix weights manually and Remove ammo.tweak file (compatibility with No Ammo Drop)
+* [LDE - Lightweight Difficulty Enhancer](https://www.nexusmods.com/cyberpunk2077/mods/5209) : (*) Fix weights manually and Remove ammo.tweak file (compatibility with No Ammo Drop)
 * [No ammo drop](https://www.nexusmods.com/cyberpunk2077/mods/5599)
 * [Restrict Crafting and Upgrading to Inside Apartments Only.](https://www.nexusmods.com/cyberpunk2077/mods/3970)
 * [Ragdoll Physics Overhaul](https://www.nexusmods.com/cyberpunk2077/mods/3858)
