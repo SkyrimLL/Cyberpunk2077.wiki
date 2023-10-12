@@ -1,3 +1,4 @@
+
 If you want to recreate this list, you can get the raw list from the CET console using:
 
 `for _, perk in ipairs(TweakDB:GetRecords('gamedataNewPerk_Record')) do print(perk:EnumName().value, ":", GetLocalizedText(perk:Loc_name_key())) end`
