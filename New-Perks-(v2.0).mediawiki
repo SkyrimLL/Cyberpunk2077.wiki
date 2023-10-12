@@ -6,12 +6,12 @@ Thanks psiberx on Discord!
 
 The rest is just formatting.
 
-| Perk | Internal string    | 
-| :---:   | :---: | 
-| !OBSOLETE | Cool_Right_Perk_3_3 |
-| Accelerated Toxin Absorption | Cool_Right_Perk_2_3 |
-| Adrenaline Rush | Body_Central_Milestone_3 |
-| Aerial Acrobat | Reflexes_Central_Perk_3_2 |
+Perk | Internal string| 
+--- | --- | 
+!OBSOLETE | Cool_Right_Perk_3_3 |
+Accelerated Toxin Absorption | Cool_Right_Perk_2_3 |
+Adrenaline Rush | Body_Central_Milestone_3 |
+Aerial Acrobat | Reflexes_Central_Perk_3_2 |
 | Aerodynamic | Reflexes_Central_Perk_3_3 |
 | Aftershock | Body_Right_Perk_3_2 |
 | Air Dash | Reflexes_Central_Milestone_3 |
